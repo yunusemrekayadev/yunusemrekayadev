@@ -86,17 +86,6 @@
 
 ---
 
-### Engineering Activity
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=yunusemrekayadev&theme=tokyo-night&bg_color=0D1117&color=38BDF8&line=38BDF8&point=F8FAFC&area=true&hide_border=true" width="100%" alt="Activity Graph" />
-</div>
-
-<div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=yunusemrekayadev&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yunusemrekayadev&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
-</div>
-
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0284C7,50:1E293B,100:0F172A&height=100&section=footer" width="100%" alt="Footer Banner" />
 </div>
