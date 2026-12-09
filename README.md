@@ -4,45 +4,67 @@
 
 <div align="center">
   <p>
-    <strong>Rust • WebAssembly • Go • TypeScript • Flutter</strong><br />
-    Building browser-native operating systems, low-latency real-time platforms, and scalable cross-platform products.
+    <strong>Flutter • Dart • TypeScript • Rust • Go • Firebase</strong><br />
+    Building offline-first mobile apps, real-time platforms, and cross-platform products that work when the network doesn't.
   </p>
 
   <p>
     <a href="https://yeksoftware.com"><img src="https://img.shields.io/badge/Portfolio-yeksoftware.com-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" /></a>
-    <a href="https://linkedin.com/in/YOUR_USERNAME"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-    <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-Hire_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-    <a href="https://yeksoftware.com/resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-10B981?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume" /></a>
+    <a href="https://github.com/yunusemrekayadev?tab=repositories"><img src="https://img.shields.io/badge/Repositories-View_All-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
   </p>
 </div>
 
 ---
 
-### What I Build
+### Featured Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/yunusemrekayadev/cloudos">CloudOS</a> — Open-Source Web OS</h4>
-      <p>Browser-based operating system engineered with modular client/server components and automated GitHub Actions CI pipelines.</p>
-      <p><code>Rust</code> <code>WebAssembly</code> <code>Go</code> <code>TypeScript</code></p>
+      <h4><a href="https://github.com/yunusemrekayadev/warranty-vault">Warranty Vault</a></h4>
+      <p>Offline Flutter vault for warranty dates and encrypted receipts. Clean architecture on SQLite.</p>
+      <p><code>Flutter</code> <code>Clean Architecture</code> <code>SQLite</code></p>
     </td>
     <td width="50%" valign="top">
-      <h4>Gaminty — Real-Time Media Platform</h4>
-      <p>Cross-platform mobile & desktop application designed for low-latency messaging and real-time voice/video communication.</p>
-      <p><code>Socket.io</code> <code>Agora SDK</code> <code>Cross-Platform</code></p>
+      <h4><a href="https://github.com/yunusemrekayadev/clinic-queue">Clinic Queue</a></h4>
+      <p>Real-time clinic queue demo with Bloc and role-scoped Firestore security.</p>
+      <p><code>Flutter</code> <code>Bloc</code> <code>Firestore</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>ListaApp — Live Logistics & Payments</h4>
-      <p>Led the engineering team and architected real-time driver geolocation tracking alongside end-to-end payment modules.</p>
-      <p><code>Flutter</code> <code>Google Maps API</code> <code>Payments</code></p>
+      <h4><a href="https://github.com/yunusemrekayadev/match-scoreboard">Match Scoreboard</a></h4>
+      <p>Live amateur football scoreboards synced in real time with Firebase Realtime Database.</p>
+      <p><code>Flutter</code> <code>Firebase</code> <code>Realtime</code></p>
     </td>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/yunusemrekayadev/warranty-vault">Warranty Vault</a> & Okulys</h4>
-      <p>Product lifecycle & warranty management system, plus event-driven real-time communication and automated push notifications.</p>
-      <p><code>Firebase</code> <code>Full-Stack</code> <code>Real-Time</code></p>
+      <h4><a href="https://github.com/yunusemrekayadev/workshop-hours">Workshop Hours</a></h4>
+      <p>Conflict-safe workshop equipment reservations.</p>
+      <p><code>Flutter</code> <code>Supabase</code> <code>Postgres</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/yunusemrekayadev/pantry-watch">Pantry Watch</a></h4>
+      <p>Offline pantry inventory and package-date tracking with Drift and Riverpod.</p>
+      <p><code>Flutter</code> <code>Drift</code> <code>Riverpod</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/yunusemrekayadev/campus-access-guide">Campus Access Guide</a></h4>
+      <p>Offline campus accessibility guide with a schematic map, built on GeoJSON and ObjectBox.</p>
+      <p><code>Flutter</code> <code>GeoJSON</code> <code>ObjectBox</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/yunusemrekayadev/trade-vocabulary-cards">Trade Vocabulary Cards</a></h4>
+      <p>Offline spaced-repetition app for job-specific English vocabulary.</p>
+      <p><code>Flutter</code> <code>Hive</code> <code>Riverpod</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/yunusemrekayadev/guest-wifi-qr">Guest Wi-Fi QR</a></h4>
+      <p>Generate guest Wi-Fi QR codes fully offline and store network credentials securely.</p>
+      <p><code>Flutter</code> <code>QR</code> <code>Offline-first</code></p>
     </td>
   </tr>
 </table>
@@ -52,14 +74,15 @@
 ### Core Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=rust,wasm,go,ts,flutter,dart,nodejs,firebase,docker,githubactions,git,linux&theme=dark" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=flutter,dart,ts,rust,go,nodejs,firebase,docker,githubactions,git,linux&theme=dark" alt="Tech Stack" />
 </div>
 
 <br />
 
-- **Systems & Backend:** Rust, WebAssembly (WASM), Go, Node.js, Real-Time WebSockets (`Socket.io`, `Agora SDK`)
-- **Frontend & Mobile:** TypeScript, Flutter, Dart, Responsive Web Architecture
-- **Cloud & DevOps:** Firebase, Docker, GitHub Actions (CI/CD), Linux, Payment & Maps APIs
+- **Mobile & Frontend:** Flutter, Dart, TypeScript, responsive web architecture
+- **Backend & Systems:** Node.js, Go, Rust, WebAssembly, real-time WebSockets
+- **Data:** Firebase / Firestore, Supabase (Postgres), SQLite / Drift, Hive, ObjectBox
+- **DevOps:** Docker, GitHub Actions (CI/CD), Linux
 
 ---
 
